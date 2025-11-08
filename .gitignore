@@ -46,3 +46,4 @@ Thumbs.db
 .amplify
 amplify_outputs*
 amplifyconfiguration*
+.vscode/settings.json

@@ -1,0 +1,6 @@
+<div class="posts">
+    <p>posts works!</p>
+    <div *ngFor="let post of postDataList">
+        <app-post [text]="post.text"></app-post>
+    </div>
+</div>
